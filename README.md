@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @MUKUND-MEHTA
 - 👀 I’m interested in practical work and intern 
-- 🌱 I’m currently learning Bachelors of technology in computer science engineering
 - 💞️ I’m looking to collaborate on ...
 - 📫 Contact via mail- mukundmehta21@gmail.com
 
